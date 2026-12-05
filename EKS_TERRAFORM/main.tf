@@ -2,9 +2,6 @@
 # --------------------------------
 # VPC and Subnet Configuration
 # --------------------------------
-provider "aws" {
-  region = "ap-southeast-2"
-}
 
 variable "vpc_id" {
   description = "Existing AWS VPC ID"
