@@ -120,7 +120,7 @@ resource "aws_eks_node_group" "example" {
     min_size     = 2
   }
 
-  instance_types = ["t3.micro"]
+  instance_types = ["t3.small"]
 
   depends_on = [
     aws_iam_role_policy_attachment.example-AmazonEKSWorkerNodePolicy,
