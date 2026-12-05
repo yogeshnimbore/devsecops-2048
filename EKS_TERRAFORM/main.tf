@@ -30,12 +30,14 @@ variable "vpc_id" {
   default     = "vpc-0e3a8a74ca52226a2"
 }
 
-# Get subnets from existing VPC
-data "aws_subnets" "vpc_subnets" {
-  filter {
-    name   = "vpc-id"
-    values = [var.vpc_id]
-  }
+variable "subnet_ids" {
+  description = "Existing subnet IDs for EKS"
+  type        = list(string)
+
+  default = [
+    "subnet-06fb5daca8d5d9c8b",
+    "subnet-05b3ef9000ebbf8a5"
+  ]
 }
 
 # Create EKS Cluster
